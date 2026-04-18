@@ -1,3 +1,20 @@
 *{
     font-family: "Geist", sans-serif
 }
+
+#issue-container{
+    max-width: 1160px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 20px;
+}
+.issue-card{
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 15px;
+    border-shadow: 1px 1px 1px 1px;
+}
+.issue-card p{
+    text-align: justify;
+}

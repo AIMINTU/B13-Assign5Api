@@ -29,14 +29,15 @@ const LoadIssue =()=>{
 
 const displayIssue = (issues50) =>{
     console.log(issues50)
-    //get container
+    //get the html issue container and empty the container
     const  issueContainer=document.getElementById("issue-container");
     issueContainer.innerHTML="";
     issues50.forEach(issue50=>{
         console.log(issue50)
         // create element
-    const div=document.createElement('div')
-    issueContainer.appendChild(div)
+    const issueCardDiv=document.createElement('div');
+    issueCardDiv.innerHTML=``;
+    issueContainer.appendChild(issueCardDiv)
 
 
 
