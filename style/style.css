@@ -1,9 +1,10 @@
 *{
     font-family: "Geist", sans-serif
 }
-
+section{
+    max-width: 1460px;
+}
 #issue-container{
-    max-width: 1160px;
     margin: 50 auto;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
