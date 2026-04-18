@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Github issues</title>
+    <!--Logo fav icon-->
+    <link rel="shortcut icon" href="assets/github-logo.png" type="image/x-icon">
+    <!--fontawesome cdn link add-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!--Diasy ui and tailwind cdn link-->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!--add google font ling-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body class=" min-h-screen max-w-md mx-auto bg-base-300 ">
+    <p class="font-bold pt-10">sign in</p>
+    <div class=" mx-auto pt-20">
+        <img class="w-[100px] mx-auto" src="assets/github-logo.png" alt="">
+        <h2 class=" mt-5 font-bold text-center">GitHub Issues Tracker</h2>
+        <p class="text-center text-[#64748B]">Sign in to manage your issues</p>
+
+    </div>
+
+    <div class="card rounded-xl w-full max-w-sm shrink-0 mx-auto pt-10">
+        <div class="card-body">
+            <fieldset class="fieldset">
+                <label class="label text-neutral font-bold">User Name</label>
+                <input id="input-ad" maxlength="5" minlength="5" value="admin" type="text" class="input bg-base-300" placeholder="admin" />
+                <label class="label text-neutral font-bold">Password</label>
+                <input id="input-pass" value="admin123" type="password" class="input bg-base-300" placeholder="admin123 " />
+                <button id="signin-btn" class="btn btn-primary mt-4">Signin</button>
+            </fieldset>
+        </div>
+    </div>
+
+
+    <script src="script/login.js"></script>
+</body>
+
+</html>

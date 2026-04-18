@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Github issues</title>
+    <!--Logo fav icon-->
+    <link rel="shortcut icon" href="assets/github-logo.png" type="image/x-icon">
+    <!--fontawesome cdn link add-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!--Diasy ui and tailwind cdn link-->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!--add google font ling-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body class=" ">
+    <header class=" mx-auto bg-base-300 pl-10 pr-10 ">
+        <section class="flex justify-between items-center">
+            <div class="flex justify-center">
+                <img class="w-[50px] mt-2 " src="assets/github-logo.png" alt="">
+                <h2 class="pl-2 font-bold pt-5">GitHub Issues Tracker</h2>
+            </div>
+            <div class="flex">
+                <div class="flex justify-center ">
+                    <label class="input validator">
+
+                        <input type="email" placeholder="search issue" />
+                    </label>
+
+                </div>
+                <button class="btn btn-primary"><i class="fa-solid fa-plus"></i>New Issue</button>
+            </div>
+
+        </section>
+
+    </header>
+    <!--navbar section-->
+
+    <section class=" max-w-[1400px] mx-auto">
+        <header class="  ">
+            <div class="max-lg:collapse bg-base-200 lg:mb-48 shadow-sm w-full rounded-md">
+                <div class=" items-center">
+                    <ul class="menu menu-horizontal px-1 gap-10 rou">
+                        <li><button onclick="LoadIssue()" class=" btn btn-primary h-10 w-30 r-10 ">All</button></li>
+                        <li><button class=" btn  h-10 w-30 r-10 text-[#64748B]">Open</button></li>
+                        <li><button class="btn  h-10 w-30 r-10 text-[#64748B]">Closed</button></li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+
+    </section>
+
+    <!--issues-->
+    <section class=" max-w-[1400px] mx-auto bg-base-200 rounded-sm">
+
+        <div class="flex justify-between items-center">
+            <div class="flex gap-4">
+                <img src="assets/Aperture.png" alt="">
+                <div class=" gap-10">
+                    <h2 class=" text-5xl font-bold">50 Issues</h2>
+                    <p class="text-[#64748B] py-1">Track and manage your project issues</p>
+                </div>
+
+            </div>
+            <div class="flex gap-3">
+                <p><span><i class=" text-white bg-green-600 rounded-full fa-regular fa-circle rounded-full"></i></span>Open</p>
+                <p><span><i class=" text-white bg-purple-600 rounded-full fa-regular fa-circle"></i></span>Closed</p>
+            </div>
+        </div>
+
+    </section>
+    <!-- api section -->
+    <section class=" max-w-[1400px] mx-auto bg-base-200 rounded-sm">
+        <div id="issue-container">
+
+        </div>
+    
+
+
+
+    </section>
+
+
+
+
+    <script src="./script/login.js"></script>
+    <script src="./script/home.js"></script>
+</body>
+
+</html>
