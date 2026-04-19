@@ -49,10 +49,10 @@
     <section class="">
         <header class="  ">
             <div class="max-lg:collapse bg-base-200 lg:mb-48 shadow-sm w-full rounded-md mx-16 auto">
-                <div class="flex items-center gap-x-20">
-                        <button onclick="LoadIssue()" class=" btn btn-primary w-30">All</button>
-                        <button onclick="LoadIssue()" class=" btn text-[#64748B] w-30">Open</button>
-                        <button onclick="LoadIssue()" class=" btn text-[#64748B] w-30">Closed</button>
+                <div class="flex items-center gap-x-10">
+                        <button onclick="loadissue()" class=" btn btn-primary w-30">All</button>
+                        <button class=" btn text-[#64748B] w-30">Open</button>
+                        <button class=" btn text-[#64748B] w-30">Closed</button>
                 </div>
             </div>
         </header>
@@ -64,7 +64,7 @@
 
         <div class="flex justify-between items-center">
             <div class="flex gap-4 pl-10">
-                <img class=" rounded-full" src="assets/Aperture.png" alt="">
+                <img src="assets/Aperture.png" alt="">
                 <div class=" gap-10">
                     <h2 class=" text-5xl font-bold">50 Issues</h2>
                     <p class="text-[#64748B] py-1">Track and manage your project issues</p>
@@ -79,21 +79,11 @@
 
     </section>
     <!-- api section -->
-    <section onclick="loadIssue()" class=" max-w-[1400px] mx-auto bg-base-500 rounded-sm py-30">
-    
-        <div id="issue-container">
-
-            <button onclick="loadIssue()">all</button>
-
-        </div>
-    
+    <section id="issue-container" class=" max-w-[1400px] mx-auto bg-base-500 rounded-sm py-30">
 
 
 
     </section>
-
-
-
 
     <script src="./script/login.js"></script>
     <script src="./script/home.js"></script>

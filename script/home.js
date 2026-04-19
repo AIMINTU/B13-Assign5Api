@@ -1,11 +1,11 @@
-const loadIssue=()=>{
-    const url="https://phi-lab-server.vercel.app/api/v1/lab/issues";
+const loadissue=()=>{
+    const url="https://phi-lab-server.vercel.app/api/v1/lab/issues"
     fetch(url)
-    .then(res=>res.json())
+    .then((res)=>res.json())
     .then(issuData=>{
-        displayIssue(issuData)
+        displayissue(issuData)
     })
-}
+};
 
 //{
 // "status": "success",
@@ -27,17 +27,17 @@ const loadIssue=()=>{
 // "updatedAt": "2024-01-15T10:30:00Z"
 // },
 
-const displayIssue =(issues50)=>{
-    console.log(issues50)
+const displayissue =(issues50)=>{
+    //console.log(issues50)
     //get the html issue container and empty the container
     const  issueContainer=document.getElementById("issue-container");
     issueContainer.innerHTML="";
-    issues50.forEach(issue50=>{
+    for(let issue50 of issues50){
         //console.log(issue50)
         // create element
-    const issueCardDiv=document.createElement('div');
-    issueCardDiv.innerHTML=` <div class="issue-card">
-                <p>${issue50.data.id}</p>
+     const issueCardDiv=document.createElement('div');
+     issueCardDiv.innerHTML=` <div class="issue-card">
+                <p>${issue50.id}</p>
                 <h2>${issue50.data.title}</h2>
                 <p>${issue50.data.description}</p>
                 <p>${issue50.priority}</p>
@@ -45,12 +45,12 @@ const displayIssue =(issues50)=>{
                 <p>${issue50.createdAt}</p>
                 <p>${issue50.updatedAt}</p>
 
-            </div>`;
+            </div>`
     issueContainer.append(issueCardDiv)
   
-    })
+    }
     
 }
 
 
-loadIssue();
+ loadissue();
